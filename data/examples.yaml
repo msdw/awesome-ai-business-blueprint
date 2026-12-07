@@ -509,3 +509,51 @@ examples:
       - product_management
     source: public
     status: accepted
+
+  - id: candidate_hn_50797973
+    name: 'Ask HN: Is Learning a Waste of Time?'
+    description: 'From HN: Ask HN: Is Learning a Waste of Time?'
+    category: ai_saas
+    industries:
+    - software_dev
+    target_users:
+    - developer
+    blueprint_stage_relevance:
+    - step_10
+    business_model: subscription_saas
+    outcome: Candidate — needs review
+    lessons:
+    - Candidate — needs review
+    tags:
+    - b2b
+    source: https://news.ycombinator.com/item?id=50797973
+    status: candidate
+    _meta:
+      points: 68
+      source: hacker_news
+      query: Show HN business tool AI
+      discovered_at: '2026-12-07T20:25:09.894354'
+  - id: candidate_hn_50767278
+    name: 'Show HN: Dex by SuperDurable – Lightweight Durable Execution Zero Dependencies'
+    description: 'From HN: Show HN: Dex by SuperDurable – Lightweight Durable Execution
+      Zero Dependencies'
+    category: ai_saas
+    industries:
+    - software_dev
+    target_users:
+    - developer
+    blueprint_stage_relevance:
+    - step_10
+    business_model: subscription_saas
+    outcome: Candidate — needs review
+    lessons:
+    - Candidate — needs review
+    tags:
+    - b2b
+    source: https://superdurable.io/
+    status: candidate
+    _meta:
+      points: 15
+      source: hacker_news
+      query: Ask HN building business AI
+      discovered_at: '2026-12-07T20:25:10.683454'
